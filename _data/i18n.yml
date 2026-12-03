@@ -11,15 +11,21 @@ de:
     services: "Unsere Services"
     alt: "Illustration zum Claim"
   facts:
-    - { v: "~20 Jahre", l: "Berufserfahrung" }
-    - { v: "Design → Betrieb", l: "ganzheitliche Beratung" }
-    - { v: "DE & Europa", l: "vor Ort oder remote" }
+    - { v: "~20 Jahre", l: "Berufserfahrung & ganzheitliche Beratung" }
+    - { v: "Deutschland & Europa", l: "remote oder vor Ort" }
+    - { v: "viele zufriedene Kunden", l: "in unterschiedlichen Branchen" }
   footer:
     tagline: "Softwarequalität von Anfang bis Ende – Beratung für Teams, die besser liefern wollen."
     nav: "Navigation"
     contact: "Kontakt"
     imprint: "Impressum"
     privacy: "Datenschutz"
+  clients:
+    eyebrow: "Referenzen"
+    title: "Diese Unternehmen haben uns vertraut"
+    lead: "Eine Auswahl der Unternehmen, für die wir in der Vergangenheit tätig waren."
+    more: "Weitere Kunden anzeigen"
+    less: "Weniger anzeigen"
   legal: "Rechtliches"
   logo_alt: "inoxio Quality Services"
   team_alt: "Teammitglied"
@@ -54,6 +60,12 @@ en:
     contact: "Contact"
     imprint: "Legal notice"
     privacy: "Privacy"
+  clients:
+    eyebrow: "References"
+    title: "Companies that have trusted us"
+    lead: "A selection of the companies we have worked for in the past."
+    more: "Show more clients"
+    less: "Show less"
   legal: "Legal"
   logo_alt: "inoxio Quality Services"
   team_alt: "Team member"
