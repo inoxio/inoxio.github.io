@@ -89,8 +89,7 @@ section#services {
 
   .cards {
     display: grid;
-    gap: 1.5rem;
-    margin-top: 3rem;
+    margin-top: 3.5rem;
     @include lg {
       grid-template-columns: repeat(3, 1fr);
     }
@@ -98,41 +97,60 @@ section#services {
 
   .card {
     position: relative;
-    padding: 2rem 1.75rem;
-    background: white;
-    border-radius: var(--radius);
-    border-top: 4px solid var(--secondary-color);
-    box-shadow: var(--shadow);
+    padding: 2.5rem 0 2rem;
+    border-top: 1px solid rgba(35, 26, 61, 0.15);
     font-size: 88%;
-    transition: transform 0.25s, box-shadow 0.25s;
 
-    &:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 40px rgba(35, 26, 61, 0.2);
+    @include lg {
+      padding: 0.5rem 2.25rem 1rem;
+      border-top: 0;
+      border-left: 1px solid rgba(35, 26, 61, 0.15);
+
+      &:first-child {
+        padding-left: 0;
+        border-left: 0;
+      }
+      &:last-child {
+        padding-right: 0;
+      }
+    }
+
+    &:first-child {
+      border-top: 0;
+      padding-top: 0.5rem;
     }
 
     .icon {
       display: block;
-      width: 56px;
-      height: 56px;
-      padding: 12px;
-      border-radius: 16px;
-      background: rgba(214, 18, 92, 0.1);
+      width: 44px;
+      height: 44px;
     }
 
     .num {
       position: absolute;
-      top: 1.5rem;
-      right: 1.75rem;
+      top: 2.5rem;
+      right: 0;
       font-family: ui-monospace, "SF Mono", Menlo, monospace;
-      font-size: 2.4rem;
+      font-size: 0.8rem;
       font-weight: 700;
-      line-height: 1;
-      color: rgba(214, 18, 92, 0.2);
+      letter-spacing: 0.2em;
+      color: var(--secondary-color);
+
+      @include lg {
+        top: 0.75rem;
+        right: 2.25rem;
+      }
+    }
+
+    &:first-child .num {
+      top: 0.75rem;
+    }
+    &:last-child .num {
+      right: 0;
     }
 
     h3 {
-      margin: 0.5rem 0 1rem;
+      margin: 1.25rem 0 1rem;
       text-align: left;
     }
 
@@ -146,10 +164,9 @@ section#services {
 
     em {
       display: block;
-      margin-top: 1rem;
-      padding: 0.75rem 1rem;
-      border-radius: 12px;
-      background: var(--secondary-bg-color);
+      margin-top: 1.25rem;
+      padding-left: 1rem;
+      border-left: 3px solid var(--secondary-color);
       font-style: normal;
       color: var(--accent-color);
     }

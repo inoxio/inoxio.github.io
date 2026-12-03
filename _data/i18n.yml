@@ -11,9 +11,9 @@ de:
     services: "Unsere Services"
     alt: "Illustration zum Claim"
   facts:
-    - { v: "~20 Jahre", l: "Berufserfahrung" }
-    - { v: "Design → Betrieb", l: "ganzheitliche Beratung" }
-    - { v: "DE & Europa", l: "vor Ort oder remote" }
+    - { v: "~20 Jahre", l: "Berufserfahrung & ganzheitliche Beratung" }
+    - { v: "Deutschland & Europa", l: "remote oder vor Ort" }
+    - { v: "viele zufriedene Kunden", l: "in unterschiedlichen Branchen" }
   footer:
     tagline: "Softwarequalität von Anfang bis Ende – Beratung für Teams, die besser liefern wollen."
     nav: "Navigation"
