@@ -2,6 +2,7 @@
 layout: legal
 ref: imprint
 lang: de
+permalink: /imprint/
 title: Impressum
 ---
 

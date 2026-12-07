@@ -1,0 +1,10 @@
+{%- comment -%} hreflang-Verweise auf alle Sprachfassungen derselben Seite (inkl. sich selbst) plus x-default (Deutsch) {%- endcomment -%}
+{%- if page.ref %}
+{%- assign versions = site.pages | where: "ref", page.ref %}
+{%- for v in versions %}
+    <link rel="alternate" hreflang="{{ v.lang }}" href="{{ v.url | replace: 'index.html', '' | absolute_url }}" />
+    {%- if v.lang == "de" %}
+    <link rel="alternate" hreflang="x-default" href="{{ v.url | replace: 'index.html', '' | absolute_url }}" />
+    {%- endif %}
+{%- endfor %}
+{%- endif %}

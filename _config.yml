@@ -17,7 +17,12 @@ title: inoxio Quality Services GmbH
 email: info@inoxio.de
 description: "Beratung für Softwarequalität und -delivery: agile Entwicklung, agiles Testen und DevOps von der Designphase bis zum Betrieb."
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://inoxio.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.inoxio.de" # the base hostname & protocol for your site (siehe CNAME)
+
+# Suchmaschinen-Verifizierung (optional): Meta-Tag-Inhalt aus Google Search Console bzw. Bing Webmaster Tools.
+# Alternativ die Domain per DNS-TXT-Eintrag verifizieren, dann bleiben die Werte leer.
+# google_site_verification: ""
+# bing_site_verification: ""
 
 # Build settings
 markdown: kramdown
