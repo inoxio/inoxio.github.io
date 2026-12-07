@@ -58,11 +58,34 @@ section#hero {
     }
   }
 
-  // Frage und Antwort als gemeinsames Konsolenfenster
+  // Frage: Zitat mit Farbverlauf-Balken, die Auslassungspunkte leiten zur Konsole über
+  .lead {
+    position: relative;
+    margin: 1.5rem 0 0;
+    padding-left: 1.1rem;
+    font-size: 125%;
+    font-weight: 300;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.92);
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0.2em;
+      bottom: 0.2em;
+      left: 0;
+      width: 3px;
+      border-radius: 3px;
+      background: linear-gradient(to bottom, #ff7aa9, #ffb86b);
+      box-shadow: 0 0 12px rgba(255, 122, 169, 0.6);
+    }
+  }
+
+  // Antwort als Konsolenfenster
   .console {
-    margin-top: 1.5rem;
+    margin-top: 0.75rem;
     padding: 1.1rem 1.25rem;
-    min-height: 8.5rem;
+    min-height: 6.5rem;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 10px;
     background: #0a0a0f;
@@ -73,22 +96,15 @@ section#hero {
     color: #7cfc9a;
     text-shadow: 0 0 6px rgba(124, 252, 154, 0.35);
 
-    // Frage: eingegebene Zeile hinter dem Prompt
-    .lead {
-      margin: 0 0 0.6rem;
-      font-size: inherit;
-      color: #e8e8ee;
-      text-shadow: none;
-
-      &::before {
-        content: "inoxio@quality:~$ ";
-        color: #ff7aa9;
-      }
-    }
-
-    // Antwort: Ausgabe, wird getippt
+    // Antwort: Eingabe hinter dem Prompt, wird getippt
     #claimtext {
       color: #7cfc9a;
+    }
+
+    .typed::before {
+      content: "inoxio@quality:~$ ";
+      color: #ff7aa9;
+      text-shadow: none;
     }
 
     // blinkender Cursor am Ende der Antwort
