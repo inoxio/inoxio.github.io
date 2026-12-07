@@ -67,7 +67,7 @@ section#hero {
   #claimtext {
     position: relative;
     margin-top: 1.5rem;
-    padding: 2.4rem 1.25rem 1.1rem;
+    padding: 1.1rem 1.25rem;
     min-height: 6.5rem;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 10px;
@@ -79,22 +79,9 @@ section#hero {
     color: #7CFC9A;
     text-shadow: 0 0 6px rgba(124, 252, 154, 0.35);
 
-    // Fensterleiste mit drei Punkten
-    &::before {
-      content: "";
-      position: absolute;
-      top: 0.8rem;
-      left: 1rem;
-      width: 0.6rem;
-      height: 0.6rem;
-      border-radius: 50%;
-      background: #ff5f57;
-      box-shadow: 1.1rem 0 0 #febc2e, 2.2rem 0 0 #28c840;
-    }
-
-    // Eingabe-Prompt
+    // Eingabe-Prompt wie in einer Shell
     .typed::before {
-      content: "$ ";
+      content: "inoxio@quality:~$ ";
       color: #ff7aa9;
       text-shadow: none;
     }
@@ -110,10 +97,6 @@ section#hero {
       background: #7CFC9A;
       box-shadow: 0 0 8px rgba(124, 252, 154, 0.6);
       animation: cursor-blink 1.06s steps(1) infinite;
-    }
-
-    &.typing .typed::after {
-      animation: none;
     }
   }
 
