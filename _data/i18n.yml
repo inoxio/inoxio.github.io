@@ -1,5 +1,10 @@
 de:
   prefix: ""
+  meta:
+    title: "inoxio Quality Services GmbH – Beratung für Softwarequalität, agiles Testen und DevOps"
+    description: "Beratung für Softwarequalität und -delivery: agile Entwicklung, agiles Testen und DevOps von der Designphase bis zum Betrieb. Erfurt, Deutschland und remote."
+    locale: "de_DE"
+    image_alt: "inoxio Quality Services GmbH"
   nav: { about: "Über uns", services: "Services", team: "Team", contact: "Kontakt" }
   hero:
     eyebrow: "Software Quality Consulting"
@@ -34,6 +39,11 @@ de:
     description: "Meik Minks - Delivery Engineer, Agile Tester und Scrum Master bei der inoxio Quality Services GmbH."
 en:
   prefix: "/en"
+  meta:
+    title: "inoxio Quality Services GmbH – Software quality, agile testing and DevOps consulting"
+    description: "Consulting for software quality and delivery: agile development, agile testing and DevOps from design to operations. Based in Erfurt, Germany, working on site or remote."
+    locale: "en_US"
+    image_alt: "inoxio Quality Services GmbH"
   nav: { about: "About", services: "Services", team: "Team", contact: "Contact" }
   hero:
     eyebrow: "Software Quality Consulting"
