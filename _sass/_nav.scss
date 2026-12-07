@@ -1,3 +1,5 @@
+@use "breakpoints" as *;
+
 nav#menu {
   position: relative;
   @include md {

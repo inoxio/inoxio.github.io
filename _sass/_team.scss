@@ -1,3 +1,5 @@
+@use "breakpoints" as *;
+
 section#team {
   background: var(--primary-color)
     linear-gradient(

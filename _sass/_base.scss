@@ -1,5 +1,5 @@
-@charset "utf-8";
-@import "breakpoints";
+@use "breakpoints" as *;
+
 
 @font-face {
   font-family: "Open Sans";
@@ -250,74 +250,5 @@ footer {
       display: inline;
       padding: 0 1.25rem 0 0;
     }
-  }
-}
-
-@import "nav";
-@import "contact";
-@import "hero";
-@import "about";
-@import "clients";
-@import "team";
-@import "legal";
-@import "mminks";
-
-section#not-found {
-  padding: 8rem 0;
-  text-align: center;
-
-  .code {
-    margin: 0;
-    font-size: clamp(5rem, 20vw, 10rem);
-    font-weight: 800;
-    line-height: 1;
-    background: linear-gradient(90deg, var(--secondary-color), #ffb86b);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.8em 1.8em;
-    border-radius: 999px;
-    background: var(--secondary-color);
-    color: white;
-    font-weight: 700;
-    text-decoration: none;
-    box-shadow: 0 8px 24px rgba(214, 18, 92, 0.4);
-  }
-}
-
-::selection {
-  background: var(--secondary-color);
-  color: white;
-}
-
-:focus-visible {
-  outline: 3px solid var(--secondary-color);
-  outline-offset: 3px;
-  border-radius: 4px;
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-
-  &.visible {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
 }

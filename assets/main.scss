@@ -2,4 +2,15 @@
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
 
-@import "application";
+@charset "utf-8";
+
+@use "base";
+@use "nav";
+@use "contact";
+@use "hero";
+@use "about";
+@use "clients";
+@use "team";
+@use "legal";
+@use "mminks";
+@use "globals";
