@@ -56,19 +56,13 @@ section#hero {
         color: transparent;
       }
     }
-
-    .lead {
-      margin: 0;
-      font-size: 120%;
-      color: rgba(255, 255, 255, 0.8);
-    }
   }
 
-  #claimtext {
-    position: relative;
+  // Frage und Antwort als gemeinsames Konsolenfenster
+  .console {
     margin-top: 1.5rem;
     padding: 1.1rem 1.25rem;
-    min-height: 6.5rem;
+    min-height: 8.5rem;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 10px;
     background: #0a0a0f;
@@ -76,17 +70,28 @@ section#hero {
     font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
     font-size: 85%;
     line-height: 1.6;
-    color: #7CFC9A;
+    color: #7cfc9a;
     text-shadow: 0 0 6px rgba(124, 252, 154, 0.35);
 
-    // Eingabe-Prompt wie in einer Shell
-    .typed::before {
-      content: "inoxio@quality:~$ ";
-      color: #ff7aa9;
+    // Frage: eingegebene Zeile hinter dem Prompt
+    .lead {
+      margin: 0 0 0.6rem;
+      font-size: inherit;
+      color: #e8e8ee;
       text-shadow: none;
+
+      &::before {
+        content: "inoxio@quality:~$ ";
+        color: #ff7aa9;
+      }
     }
 
-    // blinkender Cursor
+    // Antwort: Ausgabe, wird getippt
+    #claimtext {
+      color: #7cfc9a;
+    }
+
+    // blinkender Cursor am Ende der Antwort
     .typed::after {
       content: "";
       display: inline-block;
@@ -94,7 +99,7 @@ section#hero {
       height: 1.1em;
       margin-left: 0.15em;
       vertical-align: text-bottom;
-      background: #7CFC9A;
+      background: #7cfc9a;
       box-shadow: 0 0 8px rgba(124, 252, 154, 0.6);
       animation: cursor-blink 1.06s steps(1) infinite;
     }
