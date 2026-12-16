@@ -1,20 +1,45 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign page_name = page.title -%}
+{%- if page.collection == "jobs" -%}{%- assign page_name = page.name -%}{%- endif -%}
+{%- if page_name -%}{%- assign page_title = page_name | append: " | " | append: site.title -%}{%- else -%}{%- assign page_title = t.meta.title -%}{%- endif -%}
+{%- assign page_description = page.description | default: t.meta.description -%}
+{%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign og_image = '/assets/img/og-image.png' | absolute_url -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: 'de' }}">
   <head>
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ page.description | default: site.description }}" />
-    <meta name="theme-color" content="#231a3d" />
-    <meta property="og:title" content="{{ page.title | default: site.title }}" />
-    <meta property="og:description" content="{{ page.description | default: site.description }}" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="{{ page.url | absolute_url }}" />
-    <meta property="og:image" content="{{ '/assets/img/logo_transparent_100_100.png' | absolute_url }}" />
     <meta charset="utf-8" />
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page_description | escape }}" />
+    {%- if page.noindex %}
+    <meta name="robots" content="noindex" />
+    {%- else %}
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="{{ canonical }}" />
+    {%- endif %}
+    <meta name="theme-color" content="#231a3d" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    {%- assign alt = site.pages | where: "ref", page.ref | where_exp: "p", "p.lang != page.lang" | first -%}
-    {%- if alt %}
-    <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.url | absolute_url }}" />
-    <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}" />
+    {%- if site.google_site_verification %}
+    <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
+    {%- endif %}
+    {%- if site.bing_site_verification %}
+    <meta name="msvalidate.01" content="{{ site.bing_site_verification }}" />
+    {%- endif %}
+    {%- include lang_alternates.html %}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="inoxio Quality Services GmbH" />
+    <meta property="og:title" content="{{ page_title | escape }}" />
+    <meta property="og:description" content="{{ page_description | escape }}" />
+    <meta property="og:url" content="{{ canonical }}" />
+    <meta property="og:locale" content="{{ t.meta.locale }}" />
+    <meta property="og:image" content="{{ og_image }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{ t.meta.image_alt | escape }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@inoxio" />
+    {%- if page.ref == "index" %}
+    {%- include jsonld.html %}
     {%- endif %}
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}" />
     <link

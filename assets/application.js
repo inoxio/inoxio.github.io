@@ -45,9 +45,32 @@ if (document.getElementById("claimtext")) showClaims();
 
 function showClaims() {
   const claim = claims.random();
-  document.getElementById("claimtext").textContent = claim.heading;
+  typeClaim(document.getElementById("claimtext"), claim.heading);
   document.getElementById("claimimage").src = `/assets/${claim.image}`;
   // setTimeout(showClaims, 5000);
+}
+
+// Text wie in einer Konsole tippen; der Cursor blinkt per CSS
+function typeClaim(el, text) {
+  el.textContent = "";
+  const out = document.createElement("span");
+  out.className = "typed";
+  el.appendChild(out);
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    out.textContent = text;
+    return;
+  }
+  el.classList.add("typing");
+  let i = 0;
+  const step = () => {
+    out.textContent = text.slice(0, ++i);
+    if (i < text.length) {
+      setTimeout(step, 25 + Math.random() * 45);
+    } else {
+      el.classList.remove("typing");
+    }
+  };
+  setTimeout(step, 400);
 }
 
 const revealTargets = document.querySelectorAll(

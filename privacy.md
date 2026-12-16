@@ -2,6 +2,7 @@
 layout: legal
 ref: privacy
 lang: de
+permalink: /privacy/
 title: Datenschutzerklärung
 ---
 

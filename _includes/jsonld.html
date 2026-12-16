@@ -1,0 +1,35 @@
+{%- comment -%} Strukturierte Daten für die Startseite: Organisation und Website. {%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign home = t.prefix | append: "/" | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.inoxio.de/#organization",
+      "name": "inoxio Quality Services GmbH",
+      "url": "https://www.inoxio.de/",
+      "logo": {{ '/assets/img/logo.png' | absolute_url | jsonify }},
+      "email": "info@inoxio.de",
+      "telephone": "+49 361 4306456",
+      "description": {{ t.meta.description | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Anger 13",
+        "postalCode": "99084",
+        "addressLocality": "Erfurt",
+        "addressCountry": "DE"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ home | append: "#website" | jsonify }},
+      "url": {{ home | jsonify }},
+      "name": "inoxio Quality Services GmbH",
+      "inLanguage": {{ page.lang | jsonify }},
+      "publisher": { "@id": "https://www.inoxio.de/#organization" }
+    }
+  ]
+}
+</script>
