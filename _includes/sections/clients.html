@@ -1,0 +1,35 @@
+{%- assign c = site.data.i18n[page.lang].clients -%}
+<p class="eyebrow">{{ c.eyebrow }}</p>
+<h2>{{ c.title }}</h2>
+<p class="clients-lead">{{ c.lead }}</p>
+
+{%- comment -%} Ohne JavaScript bleiben die ersten 5 Kunden stehen; clients.js mischt. {%- endcomment %}
+<ul class="clients-featured" id="clients-featured" aria-live="off">
+    {%- for client in site.data.clients limit: 5 %}
+    <li>
+        {%- if client.logo %}
+        <img src="{{ '/assets/img/' | append: client.logo | relative_url }}" alt="">
+        {%- else %}
+        <span class="mono" aria-hidden="true">{{ client.short }}</span>
+        {%- endif %}
+        <span class="name">{{ client.name }}</span>
+    </li>
+    {%- endfor %}
+</ul>
+
+<details class="clients-all">
+    <summary>{{ c.more }}</summary>
+    <ul class="clients-featured" id="clients-all-list">
+        {%- for client in site.data.clients %}
+        <li{% if forloop.index <= 5 %} hidden{% endif %} data-short="{{ client.short }}"{% if client.logo %} data-logo="{{ '/assets/img/' | append: client.logo | relative_url }}"{% endif %}>
+            {%- if client.logo %}
+            <img src="{{ '/assets/img/' | append: client.logo | relative_url }}" alt="" loading="lazy">
+            {%- else %}
+            <span class="mono" aria-hidden="true">{{ client.short }}</span>
+            {%- endif %}
+            <span class="name">{{ client.name }}</span>
+        </li>
+        {%- endfor %}
+    </ul>
+    <button type="button" class="clients-less">{{ c.less }}</button>
+</details>

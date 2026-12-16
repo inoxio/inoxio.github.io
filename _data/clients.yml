@@ -1,0 +1,15 @@
+# Ehemalige Kunden. Optional: `logo: clients/<datei>.svg` (liegt unter assets/img/clients/).
+# Ohne Logo wird ein Monogramm mit dem Firmennamen angezeigt.
+- { name: "ALSTOM Transport Deutschland GmbH", short: "AL", logo: "clients/alstom.png" }
+- { name: "Deutsche Telekom MMS GmbH", short: "T", logo: "clients/telekom.png" }
+- { name: "Deutsche Post IT Solutions", short: "DP", logo: "clients/deutsche_post.webp" }
+- { name: "Otto GmbH & Co. KGaA", short: "OTTO", logo: "clients/otto.png" }
+- { name: "Jungheinrich AG", short: "JH", logo: "clients/jungheinrich.webp" }
+- { name: "Vorwerk Elektrowerke GmbH & Co. KG", short: "VW", logo: "clients/vorwerk.svg" }
+- { name: "Saurer Spinning Solutions GmbH & Co. KG", short: "SA", logo: "clients/saurer.svg" }
+- { name: "VALEO Telematik und Akustik GmbH", short: "VA", logo: "clients/valeo.png" }
+- { name: "Thüringer Aufbaubank", short: "TAB", logo: "clients/tab.svg" }
+- { name: "Consort Group", short: "CG", logo: "clients/consort.png" }
+- { name: "SINTEC Informatik GmbH", short: "SI", logo: "clients/sintec.png" }
+- { name: "betaset GmbH & Co. KG", short: "BS", logo: "clients/betaset.png" }
+- { name: "inverso GmbH", short: "IN", logo: "clients/inverso.svg" }
