@@ -54,5 +54,9 @@
     <main>
       {%- include nav.html -%} {{ content }} {%- include footer.html -%}
     </main>
+    {%- if jekyll.environment == "production" and site.umami_website_id != "" %}
+    <script defer src="https://stats.inoxio.de/script.js" data-website-id="{{ site.umami_website_id }}" data-domains="inoxio.de,www.inoxio.de" data-do-not-track="true"></script>
+    <script defer src="{{ '/assets/tracking.js' | relative_url }}"></script>
+    {%- endif %}
   </body>
 </html>

@@ -76,23 +76,25 @@ Tel.: +49-361-4306456
 E-Mail: info@inoxio.de
 Website: www.inoxio.de
 
-## 3. Cookies
+## 3. Cookies und Links zu anderen Anbietern
 
-Die Internetseiten der inoxio Quality Services GmbH verwenden Cookies. Cookies sind Textdateien, welche über einen Internetbrowser auf einem Computersystem abgelegt und gespeichert werden.
+Diese Internetseite setzt keine Cookies. Schriftarten und Icons werden von unserem eigenen Server ausgeliefert, es werden keine Inhalte von Servern Dritter nachgeladen. Zur Reichweitenmessung setzen wir Umami ein (siehe Abschnitt 4).
 
-Zahlreiche Internetseiten und Server verwenden Cookies. Viele Cookies enthalten eine sogenannte Cookie-ID. Eine Cookie-ID ist eine eindeutige Kennung des Cookies. Sie besteht aus einer Zeichenfolge, durch welche Internetseiten und Server dem konkreten Internetbrowser zugeordnet werden können, in dem das Cookie gespeichert wurde. Dies ermöglicht es den besuchten Internetseiten und Servern, den individuellen Browser der betroffenen Person von anderen Internetbrowsern, die andere Cookies enthalten, zu unterscheiden. Ein bestimmter Internetbrowser kann über die eindeutige Cookie-ID wiedererkannt und identifiziert werden.
-
-Durch den Einsatz von Cookies kann die inoxio Quality Services GmbH den Nutzern dieser Internetseite nutzerfreundlichere Services bereitstellen, die ohne die Cookie-Setzung nicht möglich wären.
-
-Mittels eines Cookies können die Informationen und Angebote auf unserer Internetseite im Sinne des Benutzers optimiert werden. Cookies ermöglichen uns, wie bereits erwähnt, die Benutzer unserer Internetseite wiederzuerkennen. Zweck dieser Wiedererkennung ist es, den Nutzern die Verwendung unserer Internetseite zu erleichtern. Der Benutzer einer Internetseite, die Cookies verwendet, muss beispielsweise nicht bei jedem Besuch der Internetseite erneut seine Zugangsdaten eingeben, weil dies von der Internetseite und dem auf dem Computersystem des Benutzers abgelegten Cookie übernommen wird. Ein weiteres Beispiel ist das Cookie eines Warenkorbes im Online-Shop. Der Online-Shop merkt sich die Artikel, die ein Kunde in den virtuellen Warenkorb gelegt hat, über ein Cookie.
-
-Die betroffene Person kann die Setzung von Cookies durch unsere Internetseite jederzeit mittels einer entsprechenden Einstellung des genutzten Internetbrowsers verhindern und damit der Setzung von Cookies dauerhaft widersprechen. Ferner können bereits gesetzte Cookies jederzeit über einen Internetbrowser oder andere Softwareprogramme gelöscht werden. Dies ist in allen gängigen Internetbrowsern möglich. Deaktiviert die betroffene Person die Setzung von Cookies in dem genutzten Internetbrowser, sind unter Umständen nicht alle Funktionen unserer Internetseite vollumfänglich nutzbar.
+Die Links zu Xing, Instagram, GitHub und X sind einfache Verweise. Erst wenn Sie darauf klicken, verlassen Sie unsere Seite und es gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
 
 ## 4. Erfassung von allgemeinen Daten und Informationen
 
 Die Internetseite der inoxio Quality Services GmbH erfasst mit jedem Aufruf der Internetseite durch eine betroffene Person oder ein automatisiertes System eine Reihe von allgemeinen Daten und Informationen. Diese allgemeinen Daten und Informationen werden in den Logfiles des Servers gespeichert. Erfasst werden können die (1) verwendeten Browsertypen und Versionen, (2) das vom zugreifenden System verwendete Betriebssystem, (3) die Internetseite, von welcher ein zugreifendes System auf unsere Internetseite gelangt (sogenannte Referrer), (4) die Unterwebseiten, welche über ein zugreifendes System auf unserer Internetseite angesteuert werden, (5) das Datum und die Uhrzeit eines Zugriffs auf die Internetseite, (6) eine Internet-Protokoll-Adresse (IP-Adresse), (7) der Internet-Service-Provider des zugreifenden Systems und (8) sonstige ähnliche Daten und Informationen, die der Gefahrenabwehr im Falle von Angriffen auf unsere informationstechnologischen Systeme dienen.
 
 Bei der Nutzung dieser allgemeinen Daten und Informationen zieht die inoxio Quality Services GmbH keine Rückschlüsse auf die betroffene Person. Diese Informationen werden vielmehr benötigt, um (1) die Inhalte unserer Internetseite korrekt auszuliefern, (2) die Inhalte unserer Internetseite sowie die Werbung für diese zu optimieren, (3) die dauerhafte Funktionsfähigkeit unserer informationstechnologischen Systeme und der Technik unserer Internetseite zu gewährleisten sowie (4) um Strafverfolgungsbehörden im Falle eines Cyberangriffes die zur Strafverfolgung notwendigen Informationen bereitzustellen. Diese anonym erhobenen Daten und Informationen werden durch die inoxio Quality Services GmbH daher einerseits statistisch und ferner mit dem Ziel ausgewertet, den Datenschutz und die Datensicherheit in unserem Unternehmen zu erhöhen, um letztlich ein optimales Schutzniveau für die von uns verarbeiteten personenbezogenen Daten sicherzustellen. Die anonymen Daten der Server-Logfiles werden getrennt von allen durch eine betroffene Person angegebenen personenbezogenen Daten gespeichert.
+
+### Reichweitenmessung mit Umami
+
+Diese Internetseite setzt zur Reichweitenmessung keine Cookies. Wir messen die Nutzung der Seite mit der Software Umami, die wir selbst betreiben. Das Analyse-Script wird von unserer Domain stats.inoxio.de geladen, die Daten werden auf einem von uns betriebenen Server in Frankfurt am Main (Rechenzentrum von Amazon Web Services) gespeichert und nicht an Dritte weitergegeben.
+
+Erfasst werden die aufgerufene Seite, die Herkunftsseite (Referrer), die Sprache, Bildschirmgröße, Browser, Betriebssystem, das ungefähre Herkunftsland sowie die Information, welche Abschnitte einer Seite Sie sich angesehen haben, wie weit Sie die Seite gescrollt haben und welche Links Sie angeklickt haben. Ihre IP-Adresse wird dabei nicht gespeichert. Es wird ein anonymer Wert gebildet, der Sie nicht identifiziert und aus dem wir Sie nicht wiedererkennen. Wir führen die Daten nicht mit anderen Daten zusammen und nutzen sie nur in ausgewerteter Form.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO. Unser berechtigtes Interesse liegt in der statistischen Auswertung, um die Seite verständlicher und nützlicher zu gestalten. Sie können der Messung widersprechen, indem Sie in Ihrem Browser die Einstellung „Do Not Track“ aktivieren; dann erfolgt keine Messung. Alternativ genügt eine formlose Nachricht an die oben genannte Adresse.
 
 ## 5. Routinemäßige Löschung und Sperrung von personenbezogenen Daten
 

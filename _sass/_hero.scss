@@ -7,8 +7,9 @@
 
 section#hero {
   position: relative;
-  overflow: hidden;
-  padding: 4rem 0 6rem;
+  // nur seitlich beschneiden, damit die Kennzahlen-Boxen unten überstehen können
+  overflow-x: clip;
+  padding: 4rem 0 0;
   color: white;
   background:
     radial-gradient(circle at 80% 10%, rgba(214, 18, 92, 0.45), transparent 45%),
@@ -191,17 +192,17 @@ section#hero {
       mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, black 55%, transparent 100%);
     }
   }
-}
 
-section#facts {
-  position: relative;
-  z-index: 1;
-  margin-top: -3rem;
-  padding: 0;
-
-  .content {
+  // Kennzahlen: weiße Boxen direkt im farbigen Hero-Bereich
+  .content.facts {
+    position: relative;
     display: grid;
+    grid-auto-rows: 1fr; // alle Boxen gleich hoch
+    align-items: stretch; // überschreibt align-items: center aus dem Hero-Layout
     gap: 1rem;
+    // Boxen ragen zur Hälfte in den nächsten Bereich
+    margin-top: 2rem;
+    margin-bottom: -3rem;
     padding-top: 0;
     padding-bottom: 0;
     @include md {
@@ -209,11 +210,14 @@ section#facts {
     }
 
     > div {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
       padding: 1.25rem 1.5rem;
       text-align: center;
       background: white;
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
+      // unten bündig und ohne Schatten, damit die Boxen auf dem Folgebereich aufsitzen
+      border-radius: var(--radius) var(--radius) 0 0;
 
       strong {
         display: block;
@@ -227,4 +231,9 @@ section#facts {
       }
     }
   }
+}
+
+// Platz für die überstehenden Boxen im Folgebereich
+section#hero + section {
+  padding-top: 7rem;
 }

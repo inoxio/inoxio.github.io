@@ -76,23 +76,25 @@ Tel.: +49-361-4306456
 Email: info@inoxio.de
 Website: www.inoxio.de
 
-## 3. Cookies
+## 3. Cookies and links to other providers
 
-The websites of inoxio Quality Services GmbH use cookies. Cookies are text files that are placed and stored on a computer system via an internet browser.
+This website does not set any cookies. Fonts and icons are delivered from our own server; no content is loaded from third-party servers. We use Umami for audience measurement (see section 4).
 
-Numerous websites and servers use cookies. Many cookies contain a so-called cookie ID. A cookie ID is a unique identifier of the cookie. It consists of a character string through which websites and servers can be assigned to the specific internet browser in which the cookie was stored. This enables the websites and servers visited to distinguish the individual browser of the data subject from other internet browsers containing other cookies. A particular internet browser can be recognised and identified via the unique cookie ID.
-
-Through the use of cookies, inoxio Quality Services GmbH can provide the users of this website with more user-friendly services that would not be possible without the setting of cookies.
-
-By means of a cookie, the information and offers on our website can be optimised in the interest of the user. As already mentioned, cookies enable us to recognise the users of our website. The purpose of this recognition is to make it easier for users to use our website. For example, the user of a website that uses cookies does not have to re-enter their access data each time they visit the website, because this is handled by the website and the cookie stored on the user's computer system. Another example is the cookie of a shopping cart in an online shop. The online shop remembers the items that a customer has placed in the virtual shopping cart via a cookie.
-
-The data subject may prevent our website from setting cookies at any time by means of a corresponding setting in the internet browser used, and thereby permanently object to the setting of cookies. Furthermore, cookies that have already been set can be deleted at any time via an internet browser or other software programs. This is possible in all common internet browsers. If the data subject deactivates the setting of cookies in the internet browser used, not all functions of our website may be fully usable.
+The links to Xing, Instagram, GitHub and X are simple references. Only when you click on them do you leave our website, and the privacy policy of the respective provider applies.
 
 ## 4. Collection of general data and information
 
 The website of inoxio Quality Services GmbH collects a series of general data and information each time the website is accessed by a data subject or an automated system. This general data and information is stored in the server log files. The following may be collected: (1) the browser types and versions used, (2) the operating system used by the accessing system, (3) the website from which an accessing system reaches our website (so-called referrer), (4) the sub-websites which are accessed via an accessing system on our website, (5) the date and time of access to the website, (6) an internet protocol address (IP address), (7) the internet service provider of the accessing system and (8) other similar data and information that serve to avert danger in the event of attacks on our information technology systems.
 
 When using this general data and information, inoxio Quality Services GmbH does not draw any conclusions about the data subject. Rather, this information is needed to (1) deliver the content of our website correctly, (2) optimise the content of our website and the advertising for it, (3) ensure the long-term functionality of our information technology systems and the technology of our website, and (4) provide law enforcement authorities with the information necessary for prosecution in the event of a cyber attack. This anonymously collected data and information is therefore evaluated by inoxio Quality Services GmbH, on the one hand, statistically and, on the other hand, with the aim of increasing data protection and data security in our company, in order ultimately to ensure an optimal level of protection for the personal data we process. The anonymous data of the server log files is stored separately from all personal data provided by a data subject.
+
+### Audience measurement with Umami
+
+This website does not set any cookies for audience measurement. We measure how the website is used with the software Umami, which we operate ourselves. The analytics script is loaded from our domain stats.inoxio.de; the data is stored on a server we operate in Frankfurt am Main (Amazon Web Services data centre) and is not passed on to third parties.
+
+We record the page visited, the referring page (referrer), language, screen size, browser, operating system, the approximate country of origin, and which sections of a page you have looked at, how far you have scrolled the page and which links you have clicked. Your IP address is not stored. An anonymous value is generated that does not identify you and that we cannot use to recognise you. We do not combine the data with other data and only use it in aggregated form.
+
+The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest lies in statistical analysis in order to make the website clearer and more useful. You can object to the measurement by enabling the "Do Not Track" setting in your browser, in which case no measurement takes place. Alternatively, an informal message to the address above is sufficient.
 
 ## 5. Routine erasure and blocking of personal data
 

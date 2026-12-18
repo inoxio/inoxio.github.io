@@ -10,7 +10,7 @@
 </div>
 
 <div class="contact-card" id="address">
-  <span class="label">Location</span>
+  <span class="label">Headquarters</span>
   inoxio Quality Services GmbH<br/>
   Anger 13<br/>
   99084 Erfurt, Germany

@@ -7,24 +7,21 @@ lang: de
     <div class="content">
         {% include sections/hero.html %}
     </div>
-</section>
-
-<section id="facts">
-    <div class="content">
+    <div class="content facts">
         {% for f in site.data.i18n[page.lang].facts %}<div><strong>{{ f.v }}</strong><span>{{ f.l }}</span></div>{% endfor %}
-    </div>
-</section>
-
-<section id="about">
-    <div class="content">
-        {% capture my_include %}{% include sections/about.md %}{% endcapture %}
-        {{ my_include | markdownify }}
     </div>
 </section>
 
 <section id="beliefs">
     <div class="content">
         {% capture my_include %}{% include sections/beliefs.md %}{% endcapture %}
+        {{ my_include | markdownify }}
+    </div>
+</section>
+
+<section id="about">
+    <div class="content">
+        {% capture my_include %}{% include sections/about.md %}{% endcapture %}
         {{ my_include | markdownify }}
     </div>
 </section>

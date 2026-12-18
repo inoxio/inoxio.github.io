@@ -24,6 +24,9 @@ url: "https://www.inoxio.de" # the base hostname & protocol for your site (siehe
 # google_site_verification: ""
 # bing_site_verification: ""
 
+# Umami-Reichweitenmessung (stats.inoxio.de): Website-ID aus Umami eintragen, solange sie leer ist, wird nichts geladen.
+umami_website_id: "06ac90ad-3c4a-4831-88f8-03f09abfa59e"
+
 # Build settings
 markdown: kramdown
 
